@@ -1,0 +1,204 @@
+[
+  {
+    "id": "incidentiq",
+    "name": "IncidentIQ",
+    "category": "AI & ML",
+    "subtitle": "Agentic AIOps & root cause intelligence",
+    "description": "Investigates abnormal microservice behavior, ranks likely root causes and assembles evidence-based incident reports.",
+    "technologies": [
+      "Python",
+      "LangGraph",
+      "NetworkX",
+      "FAISS",
+      "Scikit-learn",
+      "Llama 3",
+      "FastAPI",
+      "React"
+    ],
+    "implementation": "Controlled checkout traffic produces metrics, logs and traces. Threshold detection is the live default; Isolation Forest is evaluated separately. Graph ranking and a bounded agent workflow correlate evidence and retrieve runbooks.",
+    "scope": "Public GitHub Pages demo replays recorded evidence; the live lab runs locally. It is decision support, not automatic incident repair.",
+    "github": "https://github.com/Pranavkawale05/IncidentIQ",
+    "demo": "https://pranavkawale05.github.io/IncidentIQ/",
+    "label": "Agentic AI / AIOps"
+  },
+  {
+    "id": "samvidhan",
+    "name": "Samvidhan.AI",
+    "category": "AI & ML",
+    "subtitle": "Legal intelligence & hybrid RAG",
+    "description": "Answers Indian legal questions with retrieved statutory context, citation checks and evidence-based fallbacks.",
+    "technologies": [
+      "Python",
+      "LangChain",
+      "FAISS",
+      "BM25",
+      "FastAPI",
+      "React",
+      "Groq"
+    ],
+    "implementation": "Indexes 2,009 legal chunks using 384-dimensional embeddings; combines semantic and lexical retrieval, query expansion and statutory-reference matching. GPT-OSS-20B via Groq generates answers.",
+    "scope": "React frontend on Vercel and FastAPI backend on Render. Intended for legal information, not legal advice.",
+    "github": "https://github.com/Pranavkawale05/SamvidhanAI",
+    "demo": "https://samvidhan-ai-pranav-kawales-projects.vercel.app/",
+    "label": "Generative AI / NLP"
+  },
+  {
+    "id": "solarguard",
+    "name": "SolarGuard AI",
+    "category": "AI & ML",
+    "subtitle": "UPS predictive maintenance",
+    "description": "Explores fault classification and battery remaining-useful-life estimation using time-series telemetry.",
+    "technologies": [
+      "Python",
+      "XGBoost",
+      "LSTM",
+      "Raspberry Pi",
+      "Streamlit",
+      "Plotly"
+    ],
+    "implementation": "The revived dashboard uses 10,500 stored telemetry rows, 19 classifier inputs and six dashboard pages. XGBoost achieved 99.71% accuracy against rule-derived labels. LSTM estimates an assumed cycle-life target.",
+    "scope": "Research demonstration replaying stored data; accuracy against generated labels does not prove real-world failure prediction.",
+    "github": "https://github.com/Pranavkawale05/solarguard-ai",
+    "demo": "https://solarguard-predictive-ai.streamlit.app/",
+    "label": "Final-year engineering / IoT"
+  },
+  {
+    "id": "store",
+    "name": "Store_IT",
+    "category": "Software",
+    "subtitle": "Cloud file management",
+    "description": "A responsive file manager with authentication, upload, search, preview and link sharing.",
+    "technologies": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Appwrite"
+    ],
+    "implementation": "Includes file renaming, downloading, sorting, analytics and sharing workflows backed by Appwrite.",
+    "scope": "Web application.",
+    "github": "https://github.com/Pranavkawale05/Store_IT",
+    "demo": "https://store-it-git-main-pranav-kawales-projects.vercel.app",
+    "label": "Full-stack"
+  },
+  {
+    "id": "quick",
+    "name": "QuickCode",
+    "category": "Software",
+    "subtitle": "Browser-based coding platform",
+    "description": "A web application for writing and executing code through a responsive interface.",
+    "technologies": [
+      "React",
+      "Next.js",
+      "TypeScript"
+    ],
+    "implementation": "Focuses on browser-based coding workflows, real-time execution and state management.",
+    "scope": "Web application.",
+    "github": "https://github.com/Pranavkawale05/quick-code",
+    "demo": "https://quick-code-tau.vercel.app/",
+    "label": "Web development"
+  },
+  {
+    "id": "nitte",
+    "name": "Nitte Chatbot",
+    "category": "Software",
+    "subtitle": "College enquiry assistant",
+    "description": "A conversational interface for finding institution-related information.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "implementation": "Provides a lightweight web interface for college enquiries.",
+    "scope": "Web application.",
+    "github": "https://github.com/Pranavkawale05/Nitte_Chatbot",
+    "demo": "https://nitte-chatbot.netlify.app",
+    "label": "Conversational interface"
+  },
+  {
+    "id": "house",
+    "name": "House Price Prediction",
+    "category": "Data science",
+    "subtitle": "Regression & feature engineering",
+    "description": "Estimates residential property prices from attributes such as area, location and property age.",
+    "technologies": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "XGBoost"
+    ],
+    "implementation": "Preprocessing includes missing-value handling, outlier treatment and feature engineering. Compares linear regression and random forest, with XGBoost tuning.",
+    "scope": "Model performance and public deployment are not listed.",
+    "github": "",
+    "demo": "",
+    "label": "Data science / regression"
+  },
+  {
+    "id": "birds",
+    "name": "Bird Species Classification",
+    "category": "AI & ML",
+    "subtitle": "Image classification",
+    "description": "Recognizes 20 bird species using a deep learning image-classification workflow.",
+    "technologies": [
+      "TensorFlow",
+      "Keras",
+      "OpenCV",
+      "Streamlit"
+    ],
+    "implementation": "Processes images for model inference and exposes predictions through a Streamlit interface.",
+    "scope": "Academic computer vision project.",
+    "github": "",
+    "demo": "",
+    "label": "Computer vision"
+  },
+  {
+    "id": "eldercare",
+    "name": "Eldercare AI Companion",
+    "category": "AI & ML",
+    "subtitle": "Assistive technology",
+    "description": "Explores AI-assisted companionship and support for older adults.",
+    "technologies": [
+      "Python",
+      "NumPy"
+    ],
+    "implementation": "A Python-based project focused on the elderly assistance use case.",
+    "scope": "Prototype scope; not a medical or emergency service.",
+    "github": "",
+    "demo": "",
+    "label": "Assistive AI"
+  },
+  {
+    "id": "voice",
+    "name": "Voice-to-Text Transcription",
+    "category": "AI & ML",
+    "subtitle": "Mobile speech recognition",
+    "description": "Converts recorded and real-time audio to text in a mobile application.",
+    "technologies": [
+      "Flutter",
+      "GGML",
+      "Speech recognition"
+    ],
+    "implementation": "Explores a quantized tiny speech model (ggml tiny q8_0) and mobile transcription workflows.",
+    "scope": "No public deployment link supplied.",
+    "github": "",
+    "demo": "",
+    "label": "Speech / mobile"
+  },
+  {
+    "id": "queue",
+    "name": "Job Queue Management System",
+    "category": "Software",
+    "subtitle": "Scheduling & prioritization",
+    "description": "A scheduling application exploring earliest-deadline-first prioritization with patient vital inputs and alerts.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "EDF"
+    ],
+    "implementation": "Explores deadline-based queue management and displays scheduling outcomes.",
+    "scope": "Academic simulation, not a clinical triage tool.",
+    "github": "",
+    "demo": "",
+    "label": "Algorithms / scheduling"
+  }
+]

@@ -1,0 +1,15 @@
+'use strict';
+const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#nav-links');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.querySelector('span').textContent='+';}
+menu.addEventListener('click',()=>{if(nav.classList.contains('open'))closeMenu();else{nav.classList.add('open');menu.setAttribute('aria-expanded','true');menu.querySelector('span').textContent='−';}});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+const filters=[...document.querySelectorAll('.filter')],items=[...document.querySelectorAll('.archive-item')],search=document.getElementById('project-search');let active='All';
+function update(){let count=0;const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);for(const item of items){const show=(active==='All'||item.dataset.category===active)&&terms.every(t=>item.dataset.search.includes(t));item.hidden=!show;if(show)count++;}document.getElementById('project-count').textContent=`${count} of ${items.length} projects`;document.getElementById('empty').hidden=count!==0;filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===active)));}
+filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;update();}));search.addEventListener('input',update);
+function openCase(id){const target=document.getElementById(id);if(!target||!target.classList.contains('archive-item'))return;active='All';search.value='';update();target.querySelector('details').open=true;}
+document.querySelectorAll('.case-link').forEach(a=>a.addEventListener('click',()=>openCase(a.hash.slice(1))));window.addEventListener('hashchange',()=>openCase(location.hash.slice(1)));openCase(location.hash.slice(1));
+// The optional portrait is not shown unless the user's real photo loads successfully.
+const portrait=document.getElementById('portrait');portrait.addEventListener('load',()=>{portrait.hidden=false;});portrait.addEventListener('error',()=>{portrait.hidden=true;});portrait.src='images/profile.jpg';
+// Use a local PDF only after verifying the server returned a PDF, not a fallback HTML page.
+if(location.protocol==='http:'||location.protocol==='https:'){fetch('resume.pdf',{method:'HEAD',cache:'no-cache'}).then(r=>{if(r.ok&&(r.headers.get('content-type')||'').toLowerCase().includes('application/pdf')){document.querySelectorAll('.resume-link').forEach(a=>{a.href='resume.pdf';a.target='_blank';a.rel='noopener noreferrer';const label=a.querySelector('.resume-text');if(label)label.textContent='View résumé ↗';else a.innerHTML='View résumé <span aria-hidden="true">↗</span>';});}}).catch(()=>{});}
+const email='Pranavlkawale1@gmail.com';document.getElementById('copy-email').addEventListener('click',async()=>{const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(email);status.textContent='Email copied.';}catch{status.textContent='Copy this address: '+email;}});
